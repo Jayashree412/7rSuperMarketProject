@@ -1,0 +1,13 @@
+utilities\ScreenShotUtility.class
+pagefor7rmart\AdminUsersPage.class
+utilities\ExtendReportUtility.class
+utilities\FakerUtility.class
+utilities\ExcelUtility.class
+utilities\PageUtility.class
+constants\Constant.class
+pagefor7rmart\HomePage.class
+pagefor7rmart\LoginPage.class
+pagefor7rmart\AddCategoryPage.class
+utilities\FileUploadUtility.class
+pagefor7rmart\ManageNewsPage.class
+utilities\WaitUtility.class

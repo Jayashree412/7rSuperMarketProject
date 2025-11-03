@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="suite" thread-count="5">
+	<parameter name="browser" value="chrome"></parameter>
+	<parameter name="username" value="adkfjkhsf"></parameter><!-- To run the invalid method we need to provide the parameters here-->
+	<parameter name="password" value="admin"></parameter><!-- To run the invalid method we need to provide the parameters here-->
+	<test name="Grouping">
+		<groups>
+			<run>
+				<include name="Smoke"></include>
+			</run>
+		</groups>
+		<classes>
+			<class name="mainprojectfor7mart.LoginPageTest"></class>
+		</classes>
+	</test>
+</suite>
+
+<!-- Run after sometime-->

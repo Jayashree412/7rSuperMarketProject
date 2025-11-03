@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Testing" parallel="classes" thread-count="5">
+<parameter name="browser" value="chrome"></parameter><!-- kind of like declaring it globally so mentioned outside test tag-->
+<test name="Chrome Test">
+		<classes>
+			<class name="mainprojectfor7mart.AdminUsersTest"></class>
+			<class name="mainprojectfor7mart.ManageNewsPageTest"></class>
+		</classes>
+	</test>
+</suite>

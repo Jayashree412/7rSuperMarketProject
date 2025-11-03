@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MultiBrowser Testing" parallel="tests" thread-count="5" >
+<test name="Chrome Test">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="mainprojectfor7mart.AdminUsersTest"></class>
+		</classes>
+	</test>
+	<test name="Edge Test">
+		<parameter name="browser" value="Edge"></parameter>
+		<classes>
+			<class name="mainprojectfor7mart.AdminUsersTest"></class>
+		</classes>
+	</test>
+	<test name="FireFox Test">
+		<parameter name="browser" value="Firefox"></parameter>
+		<classes>
+			<class name="mainprojectfor7mart.AdminUsersTest"></class>
+		</classes>
+	</test>
+</suite>
+
+<!-- Multibrowser testing is all the browsers running at a time-->

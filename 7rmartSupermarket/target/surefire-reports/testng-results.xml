@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T13:56:34 GST" name="suite" finished-at="2025-11-03T13:56:57 GST" duration-ms="23305">
+    <groups>
+      <group name="Smoke">
+        <method signature="LoginPageTest.invalidUsername(java.lang.String,java.lang.String)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" name="invalidUsername" class="mainprojectfor7mart.LoginPageTest"/>
+        <method signature="LoginPageTest.verifyValidCredentials()[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" name="verifyValidCredentials" class="mainprojectfor7mart.LoginPageTest"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-11-03T13:56:34 GST" name="Grouping" finished-at="2025-11-03T13:56:57 GST" duration-ms="23305">
+      <class name="mainprojectfor7mart.LoginPageTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.String)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" started-at="2025-11-03T13:56:34 GST" name="beforeMethod" finished-at="2025-11-03T13:56:42 GST" duration-ms="8288" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="invalidUsername(java.lang.String,java.lang.String)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" started-at="2025-11-03T13:56:42 GST" name="invalidUsername" description="Verify using Invalid Username" finished-at="2025-11-03T13:56:43 GST" duration-ms="925" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[adkfjkhsf]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidUsername -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" started-at="2025-11-03T13:56:43 GST" name="afterMethod" finished-at="2025-11-03T13:56:44 GST" duration-ms="247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidUsername status=SUCCESS method=LoginPageTest.invalidUsername(java.lang.String,java.lang.String)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.String)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" started-at="2025-11-03T13:56:44 GST" name="beforeMethod" finished-at="2025-11-03T13:56:55 GST" duration-ms="10941" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyValidCredentials()[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" started-at="2025-11-03T13:56:55 GST" name="verifyValidCredentials" finished-at="2025-11-03T13:56:57 GST" duration-ms="2591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidCredentials -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741]" started-at="2025-11-03T13:56:57 GST" name="afterMethod" finished-at="2025-11-03T13:56:57 GST" duration-ms="233" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyValidCredentials status=SUCCESS method=LoginPageTest.verifyValidCredentials()[pri:0, instance:mainprojectfor7mart.LoginPageTest@21ba0741] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- mainprojectfor7mart.LoginPageTest -->
+    </test> <!-- Grouping -->
+  </suite> <!-- suite -->
+</testng-results>
