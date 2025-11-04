@@ -15,19 +15,18 @@ public class ScreenShotUtility
 	public void captureFailureScreenShot(WebDriver driver, String name) throws IOException 
 	{
 
-	TakesScreenshot scrShot = (TakesScreenshot) driver;
-	File screenShot = scrShot.getScreenshotAs(OutputType.FILE); // screenshot will store in temporary path
-																// "screenShot
+	TakesScreenshot scrShot = (TakesScreenshot) driver;//TakesScreenshot---is an interface which helps to take screenshot
+	File screenShot = scrShot.getScreenshotAs(OutputType.FILE); // screenshot will store in temporary path "screenShot"
 	File f1 = new File(System.getProperty("user.dir") + "\\OutputScreenshots");// Generating folder using Java
 	if (!f1.exists()) 
 	{
-		f1.mkdirs();// mkdir --> will create folder using java make directory
+		f1.mkdirs();// mkdir --> will create folder using java make directory//if we've created a folder to store, else Java will create using this method
 	}
-String timeStamp = new SimpleDateFormat("dd_MM_yyyy_hh_mm_ss").format(new Date(0));// date time capture using
-																						// java
-	File finalDestination = new File(
-			System.getProperty("user.dir") + "\\OutputScreenshots\\" + name + "_" + timeStamp + ".png");
+String timeStamp = new SimpleDateFormat("dd_MM_yyyy_hh_mm_ss").format(new Date(0));// date time capture using java
+																						
+	File finalDestination = new File(System.getProperty("user.dir") + "\\OutputScreenshots\\" + name + "_" + timeStamp + ".png");
 	FileHandler.copy(screenShot, finalDestination);// copy screenshot from temp path to project folder
+	//temporary position,where the file to placed
 }
 }
 
