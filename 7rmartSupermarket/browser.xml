@@ -4,7 +4,7 @@
 	<test name="Chrome Test">
 		<parameter name="browser" value="chrome"></parameter>
 		<classes>
-			<class name="mainprojectfor7mart.AdminUsersTest"></class>
+			<class name="mainprojectfor7mart.ManageNewsPageTest"></class>
 		</classes>
 	</test>
 	<test name="Edge Test">

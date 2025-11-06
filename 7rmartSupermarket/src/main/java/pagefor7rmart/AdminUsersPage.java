@@ -65,10 +65,10 @@ public class AdminUsersPage
 		saveButton.click();
 		return this;
 	}
-	/*public boolean isAlertDisplayedForExistingUser()
+	public boolean isAlertDisplayedForExistingUser()
 	{
 		return alert.isDisplayed();
-	}*/
+	}
 	public AdminUsersPage searchAdmin()
 	{
 		adminSearch.click();

@@ -10,6 +10,7 @@ public class Constant
 	public static final String FILEPATH=System.getProperty("user.dir")+"//src//main//resources//TestData.xlsx";//user.dir--user providing the directory.Syntax is same for all path.System.getproperty("user.dir)+ "path of the excel"
 	public static final String ATTACHMENTPATH=System.getProperty("user.dir")+"//src//main//resources//images.jpeg";
 	public static final String GETBASEURL=System.getProperty("user.dir")+"//src//test//resources//config.properties";
+	public static final String ADDCATEGORYALERT="Add category alert is displayed";
 }
 
 

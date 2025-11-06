@@ -28,7 +28,7 @@ public class BaseClass
 	
   
   @Parameters("browser")
-  @BeforeMethod(alwaysRun = true)
+  @BeforeMethod
   public void beforeMethod(String browser) throws Exception 
   {	
 	  try 
@@ -36,7 +36,6 @@ public class BaseClass
 			properties = new Properties();//property file object is created
 			fis = new FileInputStream(Constant.GETBASEURL);//file input stream-to get the path of the file
 			properties.load(fis);//path is loaded
-
 		} 
 	  catch (FileNotFoundException exception) //in case if exception occurs due to file not found
 	  	{

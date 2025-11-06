@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="mainprojectfor7mart.HomePageTest">
+      <class name="mainprojectfor7mart.AddCategoryTest">
         <methods>
-          <include name="verifylogout"/>
           <include name="afterMethod"/>
+          <include name="verifyByAddingNewCategory"/>
           <include name="beforeMethod"/>
         </methods>
-      </class> <!-- mainprojectfor7mart.HomePageTest -->
+      </class> <!-- mainprojectfor7mart.AddCategoryTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

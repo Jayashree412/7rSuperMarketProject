@@ -10,7 +10,6 @@ public class RetryMechanism implements IRetryAnalyzer//it is an interface
 
 	public boolean retry(ITestResult result) //ITestResult--it is an interface inside this
 	{
-
 		if (counter < retryLimit)
 		{
 			counter++;

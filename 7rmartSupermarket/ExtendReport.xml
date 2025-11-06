@@ -2,17 +2,17 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Suite">
 <listeners>
-	<!-- <listener class-name="generatereport.Listeners"></listener>--> <!-- packagename.classname-->
-	<listener class-name="mainprojectfor7mart.AddCategoryTest"></listener>
+	<listener class-name="generatereport.Listeners">
+	</listener> <!-- packagename.classname-->
+	<!-- <listener class-name="mainprojectfor7mart.AddCategoryTest"></listener>-->
 </listeners>
 	 <test name="ExtendReport" thread-count="5">
 	<classes>
-		<class name="mainprojectfor7mart.HomePageTest"></class><!-- provide the packagename.classname for getting the report of that particular class-->
+		<class name="mainprojectfor7mart.HomePageTest"></class>
+		<!-- provide the packagename.classname for getting the report of that particular class-->
 	</classes>
 	</test>
 </suite>
-
-
 <!-- Extendreport-how to extract report-->
 <!-- Under Listeners class we have pass and fail details-->
 <!-- report generatation code is done in Listeners-->

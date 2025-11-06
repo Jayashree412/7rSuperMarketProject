@@ -80,7 +80,7 @@
 				<configuration>
 					<testFailureIgnore>true</testFailureIgnore>
 					<suiteXmlFiles>
-						<suiteXmlFile>grouping.xml</suiteXmlFile>
+						<suiteXmlFile>grouping.xml</suiteXmlFile><!-- Only one suite will be passed here-->
 					</suiteXmlFiles>
 				</configuration>
 			</plugin>
